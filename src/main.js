@@ -1,4 +1,3 @@
-import './style.css'
 const form=document.getElementById("registerForm")
 const sikeresÜz=document.getElementById("sikeresÜzenet")
 
